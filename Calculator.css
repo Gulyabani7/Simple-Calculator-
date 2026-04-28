@@ -1,0 +1,205 @@
+@font-face {
+    font-family: Sekuya;
+    src: url(Sekuya-Regular.ttf);
+}
+
+body {
+    margin: 0px;
+    z-index: 2;
+}
+
+#MainPart{
+    font-family: Sekuya;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0px;
+    background: #2A7B9B;
+    background: linear-gradient(180deg,rgba(42, 123, 155, 1) 0%, rgba(87, 106, 199, 1) 50%, rgba(183, 83, 237, 1) 100%);
+    gap: 10vh;
+    text-align: center;
+}
+
+#MoreButton {
+    padding: 1px;
+    border-radius: 8px;
+    background-color: transparent;
+    border: none;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    cursor: pointer;
+}
+
+h1 {
+    position: relative;
+    cursor: pointer;
+    transition: 0.4s ease-in;
+    border-radius: 8px;
+}
+
+h1:hover {
+    background-color: white;
+    box-shadow: 5px 5px gray;
+}
+
+#Calculator {
+    display: flex;
+    flex-direction: column;
+    background-color: lightblue;
+    border-radius: 8px;
+    padding: 2px;
+    max-width: 100vh;
+    overflow: hidden;
+}
+
+#IGuessBro {
+    background-color: white;
+    border-radius: 8px;
+}
+
+#NumbersDiv {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items:center ;
+    position: relative;
+}
+
+.SomeButton {
+    width: 25%;
+    margin: 3px;
+    padding: 10px;
+    flex-grow: 1;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    font-family: Sekuya;
+}
+
+@media screen and (max-width: 600px) {
+    .SomeButton {
+        font-size: 0.9rem;
+    }
+}
+
+@media screen and (min-width: 601px) {
+    .SomeButton {
+        font-size : 1.2rem;
+    }
+}
+
+.Numbers:hover {
+    box-shadow: 2px 2px black;
+    color: white;
+    background-color: black;
+}
+
+#FunctionsDiv {
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.Functions {
+    font-size: x-large;
+    width: 40%;
+}
+
+.Functions:hover {
+    box-shadow: 2px 2px black;
+    color:#F0EDCC;
+    background-color: #02343F;
+}
+
+#WhyDoIExist {
+    display: flex;
+    flex-direction: row;
+}
+
+#FinalButtonDiv {
+    display: flex;
+}
+
+.FınalButton:hover {
+    box-shadow: 2px 2px black;
+    color: #042a2b;
+    background-color: #d84727;
+}
+
+#SquareRoot:hover {
+    box-shadow: none;
+    color: black;
+    background: white;
+}
+
+#CloseMoreAboutMe {
+    position: relative;
+    margin-left: 95%;
+    border: none;
+    border-radius: 16px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+#MoreAboutMe {
+    display: none;
+    position: absolute;
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    margin-bottom: auto;
+    background: #2A7B9B;
+    background: linear-gradient(180deg,rgba(42, 123, 155, 1) 0%, rgba(87, 106, 199, 1) 50%, rgba(183, 83, 237, 1) 100%);
+    padding: 10px;
+    min-height: 100%;
+    min-width: 100%;
+    border-radius: 16px;
+    transition: 0.5s ease-out;
+    z-index: 3;
+}
+
+#overlay {
+    display: none;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    position: fixed;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 1;
+}
+
+#YouTubeLink {
+    color: white;
+    position: relative;
+    text-decoration: none;
+}
+
+#YouTubeLink:before {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    height: 3px;
+    width: 0px;
+    border-radius: 64px;
+    transition: 0.3s ease;
+    background-color: red;
+}
+
+#YouTubeLink:hover:before {
+    width: 100%;
+}
+
+#YouTubeLink:hover{
+    color:red;
+    transition: 0.4s;
+}
+hr {
+    background-color: black;
+    border: 2px solid black;
+}

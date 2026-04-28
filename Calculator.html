@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator by Gülyabani</title>
+    <link rel="stylesheet" href="Calculator.css">
+    <link rel="icon" type="image/x-icon" href="https://i.ebayimg.com/images/g/KoQAAeSwaNlonq1s/s-l1600.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <button id="MoreButton"><i class="fa-regular fa-circle-question"></i></button>
+    <div id="MainPart">
+        <header>
+        <h1>Simple Calculator</h1>
+        </header>
+
+        <main>
+        <div id="Calculator">
+            <input id="IGuessBro" readonly></input>
+            <div id="FinalButtonDiv">
+                <button id="EraseButton" class="FınalButton SomeButton" onclick="ClearDisplay()">Clear</button>
+                <button id="AnswerButton" class="FınalButton SomeButton" onclick="CalculateDisplay()">Answer</button>
+                <button id="BackButton" class="FınalButton SomeButton" onclick="BackDisplay()">Back</button>
+            </div>
+            <div id="WhyDoIExist">
+                <div id="NumbersDiv">
+                    <button id="1" class="Numbers SomeButton" onclick="AddToTheDisplay(1)">1</button>
+                    <button id="2" class="Numbers SomeButton" onclick="AddToTheDisplay(2)">2</button>
+                    <button id="3" class="Numbers SomeButton" onclick="AddToTheDisplay(3)">3</button>
+                    <button id="4" class="Numbers SomeButton" onclick="AddToTheDisplay(4)">4</button>
+                    <button id="5" class="Numbers SomeButton" onclick="AddToTheDisplay(5)">5</button>
+                    <button id="6" class="Numbers SomeButton" onclick="AddToTheDisplay(6)">6</button>
+                    <button id="7" class="Numbers SomeButton" onclick="AddToTheDisplay(7)">7</button>
+                    <button id="8" class="Numbers SomeButton" onclick="AddToTheDisplay(8)">8</button>
+                    <button id="9" class="Numbers SomeButton" onclick="AddToTheDisplay(9)">9</button>
+                    <button id="0" class="Numbers SomeButton" onclick="AddToTheDisplay(0)">0</button>
+                    <button id="." class="Numbers SomeButton" onclick="AddToTheDisplay('.')">.</button>
+                </div>
+
+                <div id="FunctionsDiv">
+                    <button id="Plus" class="Functions SomeButton" onclick="AddToTheDisplay('+')">+</button>
+                    <button id="Minos" class="Functions SomeButton" onclick="AddToTheDisplay('-')">-</button>
+                    <button id="Multiply" class="Functions SomeButton" onclick="AddToTheDisplay('*')">*</button>
+                    <button id="Divide" class="Functions SomeButton" onclick="AddToTheDisplay('/')">/</button>
+                    <button id="SquareRoot" class="Functions SomeButton" onclick="AddToTheDisplay('√')" disabled>√</button>
+                    <button id="Square" class="Functions SomeButton" onclick="AddToTheDisplay('**')">Xʸ</button>
+                    <button class="Functions SomeButton" onclick="AddToTheDisplay('(')">(</button>
+                    <button class="Functions SomeButton" onclick="AddToTheDisplay(')')">)</button>
+                </div>
+            </div>
+        </div>
+        </main>
+        <div id="MoreAboutMe">
+            <div>
+                <button id="CloseMoreAboutMe"><i class="fa-solid fa-xmark"></i></button>
+                <h2><span>More About Me</span></h2>
+                <hr>
+            </div>
+            <p>This is a website made by Gülyabani (Which is me ˶˃ ᵕ ˂˶ ) in 24/04/2026 - 28/04/2026. It originally had a √ function but I couldn't make it to work.Anyways so this is a, as the name suggests, a simple calculator that use eval so you wouldn't really needed to know about math that much to do this website. Still it was fun to do try to make √ work. Also this website has a overlay feature just like the last one but I couldn't make it look good without ruining my somewhat responsive design</p>
+            <p><a href="https://www.youtube.com/@Ata%E3%81%BE" target="_blank" id="YouTubeLink"><i class="fa-brands fa-youtube"></i>Youtube</a></p>
+        </div>
+        <div id="overlay"></div>
+    </div>
+    <script src="Calculator.js"></script>
+</body>
+</html>
